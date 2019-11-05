@@ -8,7 +8,7 @@ Instructions:
 4. It uses an elastic search data store for storing continent, country, and flag data.
 
 TO be implemented.
-1. Performance and Audit logging enhancement to service. 
+1. Performance and Audit logging enhancement to service.  I would propose using the logging framework like Splunk or elk to get these statistics as well instead of a separate implementation.
 2. A metrics service that can provide - number of times certain continent/country flag has been viewed.
 
 ## **# USAGE**
