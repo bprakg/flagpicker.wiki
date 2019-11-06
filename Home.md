@@ -24,7 +24,8 @@ Sample elastic search document looks like this;
 
 Source code is available here, and it can be run like a normal maven project.
 
-just to run from docker hub - _docker run -p 8080:8080 -t bprakg/flagpicker_
+just to run from docker hub run the following
+ _docker run -p 8080:8080 -t bprakg/flagpicker_
 
 **### basic build**
 
