@@ -12,7 +12,7 @@ TO be implemented.
 2. A metrics service that can provide - number of times certain continent/country flag has been viewed.
 
 ## **# USAGE**
-Curl command to test the api - curl -X GET \ 'http://localhost:8080/flags?name=Asia' \
+Curl command to test the api - curl -X GET 'http://localhost:8080/flags?name=Africa'
 "name" is the input to the service, it can be a continent or country.  If a continent is provided then it pulls a list of countries and flags. If a country is provided then returns the flag.
 
 Sample elastic search document looks like this;
