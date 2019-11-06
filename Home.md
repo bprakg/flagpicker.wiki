@@ -24,14 +24,16 @@ Sample elastic search document looks like this;
 
 Source code is available here, and it can be run like a normal maven project.
 
+just to run from docker hub - _docker run -p 8080:8080 -t bprakg/flagpicker_
+
 **### basic build**
+
+Additional configuration to build and run
+
 Either set up a docker network or run this elastic search instance - haven't had time to document this in detail.
 
 First run the elast search set up - docker run -it -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" bprakg/elasticsearch:7.4.2
 
-docker run -p 8080:8080 -t bprakg/flagpicker
-
 use the following to build
 mvn clean install java -jar target/*.jar
 if docker available then "mvn clean package docker:build"
-
